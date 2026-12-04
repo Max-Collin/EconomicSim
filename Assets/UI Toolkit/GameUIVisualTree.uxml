@@ -1,0 +1,50 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/GameUiStyle.uss?fileID=7433441132597879392&amp;guid=6983d7e8f56eb854d83e498266aed2fe&amp;type=3#GameUiStyle" />
+    <ui:VisualElement name="Root" style="flex-grow: 1;">
+        <ui:VisualElement name="SidePanel" style="flex-grow: 1; height: 1036px; justify-content: flex-start; align-items: flex-start; align-self: flex-start;">
+            <ui:Button text="Prices" parse-escape-sequences="true" display-tooltip-when-elided="true" name="PriceButton" class="button" />
+            <ui:Button text="Button" parse-escape-sequences="true" display-tooltip-when-elided="true" class="button" />
+            <ui:Button text="Button" parse-escape-sequences="true" display-tooltip-when-elided="true" class="button" />
+            <ui:Button text="Button" parse-escape-sequences="true" display-tooltip-when-elided="true" class="button" />
+        </ui:VisualElement>
+        <ui:VisualElement name="TopRightPanel" style="flex-grow: 1; align-items: flex-start; align-self: flex-end; flex-direction: row-reverse; justify-content: flex-end; position: absolute;">
+            <ui:VisualElement name="VisualElement" class="label TRVisualElement" style="flex-grow: 1;">
+                <ui:Label tabindex="-1" text="3/12/2026&#10;" parse-escape-sequences="true" display-tooltip-when-elided="true" name="DateLabel" class="label" />
+            </ui:VisualElement>
+            <ui:VisualElement name="VisualElement" style="flex-grow: 1;">
+                <ui:Label tabindex="-1" text="9:00&#10;" parse-escape-sequences="true" display-tooltip-when-elided="true" name="TimeLabel" class="label TRVisualElement" />
+            </ui:VisualElement>
+            <ui:VisualElement name="VisualElement" style="flex-grow: 1;">
+                <ui:Label tabindex="-1" text="£100&#10;" parse-escape-sequences="true" display-tooltip-when-elided="true" name="MoneyLabel" class="label TRVisualElement" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement focusable="true" name="PriceMenu" style="flex-grow: 1; position: absolute; height: 406px; width: 1510px; top: 68px; left: 102px; color: rgb(0, 0, 0); background-color: rgb(232, 234, 255); display: flex; border-left-color: rgba(0, 0, 0, 0); border-right-color: rgba(0, 0, 0, 0); border-top-color: rgba(0, 0, 0, 0); border-bottom-color: rgba(0, 0, 0, 0);">
+            <ui:VisualElement name="ColumnHeader" style="flex-grow: 1; flex-direction: row; background-color: rgba(0, 0, 0, 0); align-self: flex-start; align-items: stretch; justify-content: space-around; flex-wrap: nowrap; display: flex; opacity: 1; height: auto;">
+                <ui:Label tabindex="-1" text="Product&#10;" parse-escape-sequences="true" display-tooltip-when-elided="true" name="ProductLabel" class="productColumn" style="height: 26px; width: 100px;" />
+                <ui:Label tabindex="-1" text="Price&#10;" parse-escape-sequences="true" display-tooltip-when-elided="true" name="PriceLabel" class="priceColumn" style="height: 23px; width: 100px;" />
+            </ui:VisualElement>
+            <ui:ScrollView name="PriceScrollView" style="flex-grow: 1; background-color: rgba(120, 116, 116, 0.5); align-items: stretch; justify-content: space-between; align-self: flex-start;">
+                <ui:VisualElement name="Product1" style="flex-grow: 1; flex-direction: row; align-items: center; justify-content: flex-start; align-self: flex-start;">
+                    <ui:Label tabindex="-1" text="Label" parse-escape-sequences="true" display-tooltip-when-elided="true" name="Label" class="productColumn" style="white-space: nowrap; width: 100px;" />
+                    <ui:FloatField value="0" class="priceColumn" style="align-self: auto; justify-content: flex-start; align-items: auto; width: 100px;" />
+                </ui:VisualElement>
+                <ui:VisualElement name="Product2" style="flex-grow: 1; flex-direction: row; align-items: center; justify-content: flex-start; align-self: flex-start;">
+                    <ui:Label tabindex="-1" text="Label" parse-escape-sequences="true" display-tooltip-when-elided="true" class="productColumn" style="white-space: nowrap; width: 100px;" />
+                    <ui:FloatField value="0" class="priceColumn" style="align-self: auto; justify-content: flex-start; align-items: auto; width: 100px;" />
+                </ui:VisualElement>
+                <ui:VisualElement name="Product3" style="flex-grow: 1; flex-direction: row; align-items: center; justify-content: flex-start; align-self: flex-start; width: auto;">
+                    <ui:Label tabindex="-1" text="Label" parse-escape-sequences="true" display-tooltip-when-elided="true" class="productColumn" style="white-space: nowrap; width: 100px;" />
+                    <ui:FloatField value="0" class="priceColumn" style="align-self: auto; justify-content: flex-start; align-items: auto; width: 100px;" />
+                </ui:VisualElement>
+                <ui:VisualElement name="Product4" style="flex-grow: 1; flex-direction: row; align-items: center; justify-content: flex-start; align-self: flex-start;">
+                    <ui:Label tabindex="-1" text="Label" parse-escape-sequences="true" display-tooltip-when-elided="true" class="productColumn" style="white-space: nowrap; width: 100px;" />
+                    <ui:FloatField value="0" class="priceColumn" style="align-self: auto; justify-content: flex-start; align-items: auto; width: 100px; -unity-text-align: upper-right;" />
+                </ui:VisualElement>
+            </ui:ScrollView>
+        </ui:VisualElement>
+        <ui:VisualElement name="BottomPanel" style="flex-grow: 1; height: auto; align-self: flex-start; align-items: flex-start; justify-content: flex-start; width: auto; flex-direction: row;">
+            <ui:Button text="Button" parse-escape-sequences="true" display-tooltip-when-elided="true" class="button" />
+            <ui:Button text="Button" parse-escape-sequences="true" display-tooltip-when-elided="true" class="button" style="white-space: nowrap;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

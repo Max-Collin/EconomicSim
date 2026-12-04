@@ -1,0 +1,58 @@
+.TRVisualElement {
+    background-color: rgb(58, 58, 70);
+    padding-right: 10px;
+    padding-left: 10px;
+    border-left-color: rgb(0, 0, 0);
+    border-right-color: rgb(0, 0, 0);
+    border-top-color: rgb(0, 0, 0);
+    border-bottom-color: rgb(0, 0, 0);
+    border-top-width: 5px;
+    border-right-width: 5px;
+    border-bottom-width: 5px;
+    border-left-width: 5px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.label {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+}
+
+.button {
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    font-size: 20px;
+    transition-duration: 0.15s;
+}
+
+.button:hover {
+    scale: 1.1 1.1;
+    background-color: rgba(44, 133, 164, 0.66);
+}
+
+.price-row {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.col-product {
+    width: 120px;
+    flex-shrink: 0;
+}
+
+.col-price {
+    width: 80px;
+    flex-shrink: 0;
+}
+
+.col-stat {
+    width: 60px;
+    flex-shrink: 0;
+}
+

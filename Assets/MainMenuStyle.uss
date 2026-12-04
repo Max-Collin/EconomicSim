@@ -1,0 +1,24 @@
+.header {
+    font-size: 40px;
+    color: rgb(255, 255, 255);
+    -unity-font: url('project://database/Assets/UnityDefaultRuntimeTheme.tss?fileID=2230732570650464555&guid=fdf78505d88bd0f4e882872f26626885&type=3#NotInter-Regular');
+}
+
+.button {
+    font-size: 20px;
+    width: 220px;
+    height: 60px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    background-image: none;
+    align-self: center;
+    justify-content: flex-start;
+    transition-duration: 0.15s;
+}
+
+.button:hover {
+    scale: 1.1 1.1;
+    background-color: rgba(65, 71, 106, 0.67);
+}
